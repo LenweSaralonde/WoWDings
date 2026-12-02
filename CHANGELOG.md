@@ -1,6 +1,10 @@
 Changelog
 =========
 
+v1.9.3
+------
+* Updated for WoW Midnight 12.1.7.
+
 v1.9.2
 ------
 * Updated for Wow Midnight 12.1.5 and WoW Forever.

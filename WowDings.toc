@@ -1,6 +1,6 @@
 ## Interface: 120107, 50504, 20506, 11509, 16001
 ## Title: WoW Dings
-## Version: 1.9.2
+## Version: 1.9.3
 ## IconTexture: Interface\AddOns\WoWDings\WoWDings.blp
 ## Author: LenweSaralonde
 ## Notes: Allows you to send special characters into chat messages.
